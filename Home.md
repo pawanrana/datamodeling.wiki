@@ -1,5 +1,5 @@
 # Hadoop Data Types
-
+![Hadoop Data Types](https://github.com/pawanrana/datamodeling/blob/master/hadoop-data-type-writable-interface.png)
 
 
 # Hadoop Data Formats
