@@ -1,6 +1,8 @@
 # Hadoop Data Types
 ![Hadoop Data Types](https://github.com/pawanrana/datamodeling/blob/master/hadoop-data-type-writable-interface.png)
 
+# Hadoop - Create Custom DataType
+[http://www.snnmo.com/blog/articles/big-data/creating-custom-hadoop-writable-data-type.shtml](http://www.snnmo.com/blog/articles/big-data/creating-custom-hadoop-writable-data-type.shtml)
 
 # Hadoop Data Formats
 ![Hadoop Data Formats](https://github.com/pawanrana/datamodeling/blob/master/hadoop-data-type-inputformat-interface.png)
