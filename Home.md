@@ -3,7 +3,7 @@
 
 # Hadoop - Create Custom DataType
 [http://www.snnmo.com/blog/articles/big-data/creating-custom-hadoop-writable-data-type.shtml](http://www.snnmo.com/blog/articles/big-data/creating-custom-hadoop-writable-data-type.shtml)
-
+[https://learnhadoopwithme.wordpress.com/tag/writablecomparable/](https://learnhadoopwithme.wordpress.com/tag/writablecomparable/)
 # Hadoop Data Formats
 ![Hadoop Data Formats](https://github.com/pawanrana/datamodeling/blob/master/hadoop-data-type-inputformat-interface.png)
 
