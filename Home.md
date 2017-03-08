@@ -15,5 +15,8 @@
 
 # Processing XML in Hadoop
 For anyone trying to process XML with Hadoop: try Mahout’s XmlInputFormat.
+
+# Serializer in Hadoop
+org.apache.hadoop.io.serializer.WritableSerialization
 # WIP
 [http://lintool.github.io/Cloud9/docs/content/data-types.html](Look at this and understand)
