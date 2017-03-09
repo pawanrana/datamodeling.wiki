@@ -49,14 +49,20 @@ In short, InputFormat reads files and identifies individual records, while DeSer
 #Using SerDe in Hive
 [http://blog.cloudera.com/blog/2012/12/how-to-use-a-serde-in-apache-hive/](http://blog.cloudera.com/blog/2012/12/how-to-use-a-serde-in-apache-hive/)
 # WIP
-Hadoop Data Types
 Hadoop File Formats
+
 	- Plain-Text (CSV, TSV, Fixed-Width)
+
 	- Complex Text (complex text structures, array, map, struct) like Log files, time-series data
+
 	- KeyValue
+
 	- SequenceFiles
+
 	- Avro
+
 	- Parquet
+
 	- Custom File Formats
 
 Model Data in Hive	
