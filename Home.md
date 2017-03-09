@@ -44,5 +44,8 @@ Scenario 1: Let's say you have an input json file where one line contains one js
 Scenario 2: If you have an input file where your one json record spans across multiple lines and you want to read it as it is then you should first write a custom input format to read in 1 json record and then this read json record will go to Custom SerDe for Interpretation the way you want to interpret it.
 
 In short, InputFormat reads files and identifies individual records, while DeSerializer converts the bytes returned in one single record to an Object. Similarly, Serializer converts one object into bytes that constitutes a record and Output format writes all the records to a persistance store like File.
+
+#Using SerDe in Hive
+[http://blog.cloudera.com/blog/2012/12/how-to-use-a-serde-in-apache-hive/](http://blog.cloudera.com/blog/2012/12/how-to-use-a-serde-in-apache-hive/)
 # WIP
 [http://lintool.github.io/Cloud9/docs/content/data-types.html](Look at this and understand)
