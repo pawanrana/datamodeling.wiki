@@ -59,7 +59,9 @@ In short, InputFormat reads files and identifies individual records, while DeSer
 
 	- SequenceFiles
 
-	- Avro
+### 	- Avro
+[https://github.com/phunt/avro-rpc-quickstart](https://github.com/phunt/avro-rpc-quickstart)
+[https://github.com/pawanrana/avro](https://github.com/pawanrana/avro)
 
 	- Parquet
 
