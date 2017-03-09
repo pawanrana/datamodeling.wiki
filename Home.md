@@ -4,9 +4,10 @@
 # Hadoop - Create Custom DataType
 [http://www.snnmo.com/blog/articles/big-data/creating-custom-hadoop-writable-data-type.shtml](http://www.snnmo.com/blog/articles/big-data/creating-custom-hadoop-writable-data-type.shtml)
 [https://learnhadoopwithme.wordpress.com/tag/writablecomparable/](https://learnhadoopwithme.wordpress.com/tag/writablecomparable/)
+[https://developer.yahoo.com/hadoop/tutorial/module5.html#types](https://developer.yahoo.com/hadoop/tutorial/module5.html#types)
 # Hadoop Data Formats
 ![Hadoop Data Formats](https://github.com/pawanrana/datamodeling/blob/master/hadoop-data-type-inputformat-interface.png)
-
+[https://developer.yahoo.com/hadoop/tutorial/module5.html#inputformat](https://developer.yahoo.com/hadoop/tutorial/module5.html#inputformat)
 ## Hadoop Input Formats
     Hadoop input formats is made of two principal components
         1. Logical Splits and Not Physical Splits
