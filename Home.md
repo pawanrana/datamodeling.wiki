@@ -42,5 +42,7 @@ Let's take an example of JSON format for better understanding.
 Scenario 1: Let's say you have an input json file where one line contains one json record. So Default FileInputFormat will work all right as 1 line will be 1 record. So,now you just need Custom Serde to interpret the read record in a way you want.
 
 Scenario 2: If you have an input file where your one json record spans across multiple lines and you want to read it as it is then you should first write a custom input format to read in 1 json record and then this read json record will go to Custom SerDe for Interpretation the way you want to interpret it.
+
+In short, InputFormat reads files and identifies individual records, while DeSerializer converts the bytes returned in one single record to an Object. Similarly, Serializer converts one object into bytes that constitutes a record and Output format writes all the records to a persistance store like File.
 # WIP
 [http://lintool.github.io/Cloud9/docs/content/data-types.html](Look at this and understand)
