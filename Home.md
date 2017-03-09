@@ -26,9 +26,13 @@ org.apache.hadoop.io.serializer.WritableSerialization
 
 #Custom Serde and/or Custom Input/Output Data Formats
 What is a SerDe? 
+
 1.SerDe is a short name for "Serializer and Deserializer." 
+
 2.Hive uses SerDe and SerDe uses FileFormat to read and write table rows. 
+
 3.HDFS files --> InputFileFormat --> Deserializer --> Row object 
+
 4.Row object --> Serializer --> OutputFileFormat --> HDFS files
 
 You need to have custom fileformat(input/output) when you want to read a record in a different way than usual(where records are separated by '\n'). However, once you have read individual records using Fileformat (by splitting the file in fileformat and customizing the RecordReader) then you need to have customize SerDe if you want to interpret the read records in a custom way.
