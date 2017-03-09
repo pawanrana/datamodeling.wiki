@@ -23,5 +23,8 @@ For anyone trying to process XML with Hadoop: try Mahout’s XmlInputFormat.
 [http://www.snnmo.com/blog/articles/big-data/XML-parsing-with-Mapreduce.shtml](http://www.snnmo.com/blog/articles/big-data/XML-parsing-with-Mapreduce.shtml)
 # Serializer in Hadoop
 org.apache.hadoop.io.serializer.WritableSerialization
+
+#Custom Serde and/or Custom Input/Output Data Formats
+How are they different, if at all they are different? Provide Examples?
 # WIP
 [http://lintool.github.io/Cloud9/docs/content/data-types.html](Look at this and understand)
