@@ -49,7 +49,7 @@ In short, InputFormat reads files and identifies individual records, while DeSer
 #Using SerDe in Hive
 [http://blog.cloudera.com/blog/2012/12/how-to-use-a-serde-in-apache-hive/](http://blog.cloudera.com/blog/2012/12/how-to-use-a-serde-in-apache-hive/)
 # WIP
-Hadoop File Formats
+## Hadoop File Formats
 
 	- Plain-Text (CSV, TSV, Fixed-Width)
 
@@ -65,7 +65,7 @@ Hadoop File Formats
 
 	- Custom File Formats
 
-Model Data in Hive
+## Model Data in Hive
 	
 	- Plain-Text (CSV, TSV, Fixed-Width)
 
@@ -81,7 +81,7 @@ Model Data in Hive
 
 	- Custom
 
-Model Data in Hbase/Cassandra	(Wide-Column Store/Column Family)
+## Model Data in Hbase/Cassandra	(Wide-Column Store/Column Family)
 
 	- Plain-Text (CSV, TSV, Fixed-Width)
 
@@ -97,7 +97,7 @@ Model Data in Hbase/Cassandra	(Wide-Column Store/Column Family)
 
 	- Custom
 	
-Model Data in CouchBase/MongoDb (Document-Store)	
+## Model Data in CouchBase/MongoDb (Document-Store)	
 
 	- Plain-Text (CSV, TSV, Fixed-Width)
 
@@ -113,7 +113,7 @@ Model Data in CouchBase/MongoDb (Document-Store)
 
 	- Custom
 	
-Model Data in Redis/DynamoDb (In-Memory, Key-value/Tuple Store)	
+## Model Data in Redis/DynamoDb (In-Memory, Key-value/Tuple Store)	
 
 	- Plain-Text (CSV, TSV, Fixed-Width)
 
@@ -129,7 +129,7 @@ Model Data in Redis/DynamoDb (In-Memory, Key-value/Tuple Store)
 
 	- Custom
 
-Model Data in GraphStore(Neo4J) 
+## Model Data in GraphStore(Neo4J) 
 
 	- Plain-Text (CSV, TSV, Fixed-Width)
 
@@ -145,7 +145,7 @@ Model Data in GraphStore(Neo4J)
 
 	- Custom	
 
-Model Data in Time Series / Streaming Databases - Riak TS 
+## Model Data in Time Series / Streaming Databases - Riak TS 
 
 	- Plain-Text (CSV, TSV, Fixed-Width)
 
