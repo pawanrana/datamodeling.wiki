@@ -25,14 +25,18 @@ For anyone trying to process XML with Hadoop: try Mahout’s XmlInputFormat.
 org.apache.hadoop.io.serializer.WritableSerialization
 
 #Custom Serde and/or Custom Input/Output Data Formats
-What is a SerDe? 1.SerDe is a short name for "Serializer and Deserializer." 2.Hive uses SerDe (and FileFormat) to read and write table rows. 3.HDFS files-->InputFileFormat--> --> Deserializer --> Row object 4.Row object -->Serializer --> --> OutputFileFormat --> HDFS files
+What is a SerDe? 
+1.SerDe is a short name for "Serializer and Deserializer." 
+2.Hive uses SerDe and SerDe uses FileFormat to read and write table rows. 
+3.HDFS files --> InputFileFormat --> Deserializer --> Row object 
+4.Row object --> Serializer --> OutputFileFormat --> HDFS files
 
-So,3rd and 4th points are clearly inferring the difference. You need to have custom fileformat(input/output) when you want to read a record in a different way than usual(where records are separated by '\n'). And you need to have customize SerDe when you want to interpret the read records in a custom way.
+You need to have custom fileformat(input/output) when you want to read a record in a different way than usual(where records are separated by '\n'). However, once you have read individual records using Fileformat (by splitting the file in fileformat and customizing the RecordReader) then you need to have customize SerDe if you want to interpret the read records in a custom way.
 
-Let's take an example of commonly used format JSON.
+Let's take an example of JSON format for better understanding.
 
-Scenario 1: Let's say you have an input json file where one line contains one json record. So,now you just needs Custom Serde to interpret the read record in a way you want. No need of custom inout format as 1 line will be 1 record.
+Scenario 1: Let's say you have an input json file where one line contains one json record. So Default FileInputFormat will work all right as 1 line will be 1 record. So,now you just need Custom Serde to interpret the read record in a way you want.
 
-Scenario 2: Now if you have an input file where your one json record spans across multiple lines and you want to read it as it is then you should first write a custom input format to read in 1 json record and then this read json record will go to Custom SerDe.
+Scenario 2: If you have an input file where your one json record spans across multiple lines and you want to read it as it is then you should first write a custom input format to read in 1 json record and then this read json record will go to Custom SerDe for Interpretation the way you want to interpret it.
 # WIP
 [http://lintool.github.io/Cloud9/docs/content/data-types.html](Look at this and understand)
