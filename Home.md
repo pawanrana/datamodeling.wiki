@@ -163,4 +163,7 @@ In short, InputFormat reads files and identifies individual records, while DeSer
 	- Parquet
 
 	- Custom
-	
+# Temporal Data Modeling
+# Hierarchical Data Modelling
+# Mutable data handling(CDC)	
+# Facts/Dimensional Modelling
