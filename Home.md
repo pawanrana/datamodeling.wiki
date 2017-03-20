@@ -251,7 +251,9 @@ Time taken: 0.123 seconds, Fetched: 2 row(s)
 Also, please go through the link below to get more understanding of xml handling in hive.
 https://github.com/pawanrana/Hive-XML-SerDe
 
-### Json
+### Json in Hive
+https://community.hortonworks.com/articles/37937/importing-and-querying-json-data-in-hive.html
+https://pkghosh.wordpress.com/2012/05/06/hive-plays-well-with-json/
 
 ### Avro
 
