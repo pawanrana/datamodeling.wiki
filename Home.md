@@ -248,6 +248,9 @@ OK
 3	Samsung S6	phone	650.0	12	{"battery":"10Hrs","storage":"16GB"}
 Time taken: 0.123 seconds, Fetched: 2 row(s)
 ```
+Also, please go through the link below to get more understanding of xml handling in hive.
+https://github.com/pawanrana/Hive-XML-SerDe
+
 ### Json
 
 ### Avro
