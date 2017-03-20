@@ -254,6 +254,8 @@ http://stackoverflow.com/questions/24607685/loading-xml-data-into-hive-table-org
 
 Schema-On-Read Approach for Xml Handling in Hive - http://completehadooptraining.blogspot.in/2013/02/hivexml-processing.html
 
+Infer XML Schema from XML - https://github.com/pawanrana/spark-xml
+
 ### Json in Hive
 
 https://pkghosh.wordpress.com/2012/05/06/hive-plays-well-with-json/
