@@ -372,5 +372,7 @@ Please remember that columns names in Hive are case-insensitive, so a JSON objec
 	- Custom
 # Temporal Data Modeling
 # Hierarchical Data Modelling
+## SQL
+https://www.slideshare.net/billkarwin/models-for-hierarchical-data
 # Mutable data handling(CDC)	
 # Facts/Dimensional Modelling
