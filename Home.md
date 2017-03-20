@@ -250,6 +250,9 @@ Time taken: 0.123 seconds, Fetched: 2 row(s)
 ```
 Also, please go through the link below to get more understanding of xml handling in hive.
 https://github.com/pawanrana/Hive-XML-SerDe
+http://stackoverflow.com/questions/24607685/loading-xml-data-into-hive-table-org-apache-hadoop-hive-ql-metadata-hiveexcepti
+
+Schema-On-Read Approach for Xml Handling in Hive - http://completehadooptraining.blogspot.in/2013/02/hivexml-processing.html
 
 ### Json in Hive
 
