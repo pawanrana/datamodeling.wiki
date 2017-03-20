@@ -73,6 +73,7 @@ In short, InputFormat reads files and identifies individual records, while DeSer
 	- Plain-Text (CSV, TSV, Fixed-Width)
 
 	- Complex Text (complex text structures, array, map, struct) like Log files, time-series data
+https://joshuafennessy.com/2015/07/09/introduction-to-hive-complex-data-types-part-1-array/
 
 	- XML
 
