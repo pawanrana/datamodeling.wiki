@@ -258,10 +258,13 @@ https://github.com/apache/hcatalog/blob/branch-0.5/core/src/main/java/org/apache
 http://ottomata.org/tech/too-many-hive-json-serdes/
 
 Infer Json Schema from a Json file - https://github.com/pawanrana/hive-serde-schema-gen
+https://github.com/pawanrana/hive-json-schema
 
 Schema on Read (Spark SQL) Approach to parse Json data - https://community.hortonworks.com/articles/43701/json-to-sql-using-spark.html
 
 Schmea on Read (Hive) Approach to parse Json data - https://community.hortonworks.com/articles/37937/importing-and-querying-json-data-in-hive.html
+
+Both Schema-On-Read/Schema-On-Write - http://thornydev.blogspot.in/2013/07/querying-json-records-via-hive.html
 ```
 This SerDe can be used to read data in JSON format. For example, if your JSON files had the following contents: {"field1":"data1","field2":100,"field3":"more data1","field4":123.001} {"field1":"data2","field2":200,"field3":"more data2","field4":123.002} {"field1":"data3","field2":300,"field3":"more data3","field4":123.003} {"field1":"data4","field2":400,"field3":"more data4","field4":123.004}
 
