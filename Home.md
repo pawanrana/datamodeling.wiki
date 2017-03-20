@@ -252,14 +252,16 @@ Also, please go through the link below to get more understanding of xml handling
 https://github.com/pawanrana/Hive-XML-SerDe
 
 ### Json in Hive
-https://community.hortonworks.com/articles/37937/importing-and-querying-json-data-in-hive.html
+
 https://pkghosh.wordpress.com/2012/05/06/hive-plays-well-with-json/
 https://github.com/apache/hcatalog/blob/branch-0.5/core/src/main/java/org/apache/hcatalog/data/JsonSerDe.java
 http://ottomata.org/tech/too-many-hive-json-serdes/
 
 Infer Json Schema from a Json file - https://github.com/pawanrana/hive-serde-schema-gen
 
-Schema on Read Approach to parse Json data - https://community.hortonworks.com/articles/43701/json-to-sql-using-spark.html
+Schema on Read (Spark SQL) Approach to parse Json data - https://community.hortonworks.com/articles/43701/json-to-sql-using-spark.html
+
+Schmea on Read (Hive) Approach to parse Json data - https://community.hortonworks.com/articles/37937/importing-and-querying-json-data-in-hive.html
 ```
 This SerDe can be used to read data in JSON format. For example, if your JSON files had the following contents: {"field1":"data1","field2":100,"field3":"more data1","field4":123.001} {"field1":"data2","field2":200,"field3":"more data2","field4":123.002} {"field1":"data3","field2":300,"field3":"more data3","field4":123.003} {"field1":"data4","field2":400,"field3":"more data4","field4":123.004}
 
