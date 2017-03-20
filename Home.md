@@ -70,20 +70,20 @@ In short, InputFormat reads files and identifies individual records, while DeSer
 
 ## Model Data in Hive
 	
-	- Plain-Text (CSV, TSV, Fixed-Width)
+### Plain-Text (CSV, TSV, Fixed-Width)
 
-	- Complex Text (complex text structures, array, map, struct) like Log files, time-series data
+### Complex Text (complex text structures, array, map, struct) like Log files, time-series data
 https://joshuafennessy.com/2015/07/09/introduction-to-hive-complex-data-types-part-1-array/
 
-	- XML
+### XML
 
-	- Json
+### Json
 
-	- Avro
+### Avro
 
-	- Parquet
+### Parquet
 
-	- Custom
+### Custom
 
 ## Model Data in Hbase/Cassandra	(Wide-Column Store/Column Family)
 
