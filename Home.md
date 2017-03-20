@@ -74,6 +74,26 @@ In short, InputFormat reads files and identifies individual records, while DeSer
 
 ### Complex Text (complex text structures, array, map, struct) like Log files, time-series data
 https://joshuafennessy.com/2015/07/09/introduction-to-hive-complex-data-types-part-1-array/
+https://www.cloudera.com/documentation/enterprise/5-5-x/topics/impala_struct.html#struct
+
+CREATE TABLE user (
+     name      STRING,
+     id        BIGINT,
+     isFTE     BOOLEAN,
+     role      VARCHAR(64),
+     salary    DECIMAL(8,2),
+     phones    ARRAY<INT>,
+     deductions MAP<CHAR, FLOAT>,
+     address   STRUCT<street:STRING, city:STRING, state:STRING, zip:INT>,
+     others    UNIONTYPE<FLOAT,BOOLEAN,STRING>,
+     misc      BINARY
+     )
+ROW FORMAT DELIMITED 
+    FIELDS TERMINATED BY '\001'
+    COLLECTION ITEMS TERMINATED BY '\002'
+    MAP KEYS TERMINATED BY '\003'
+    LINES TERMINATED BY '\n';
+
 
 ### XML
 
