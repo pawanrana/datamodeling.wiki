@@ -156,8 +156,98 @@ hive> load data local inpath '/home/training/structfile' into table tab11;
 
 hive>select addr.city from tab11;
 ```
-### XML
+### XML in Hive
+To perform this recipe, you should have a running Hadoop cluster as well as the latest version of Hive installed on it. Here, I am using Hive 1.2.1. Apart from Hive, we also need XML SerDe.
 
+There are various XML SerDe that have been made available by open source developers. Out of these, XML SerDe at https://github.com/dvasilen/Hive-XML-SerDe is well developed and quite useful. So, we can download the jar from http://search.maven.org/remotecontent?filepath=com/ibm/spss/hive/serde2/xml/hivexmlserde/1.0.5.3/hivexmlserde-1.0.5.3.jar.
+
+How to do it...
+Now, let's assume that in our e-commerce project, we have data that is stored in the XML format, as follows:
+```
+<products>
+    <product id="1">
+        <name>iPhone 6</name>
+        <category>phone</category>
+        <price>600</price>
+        <stock>14</stock>
+        <features>
+            <storage>64GB</storage>
+            <battery>20Hrs</battery>
+        </features>
+    </product>
+    <product id="2">
+        <name>iPhone 6 Plus</name>
+        <category>phone</category>
+        <price>800</price>
+        <stock>15</stock>
+        <features>
+            <storage>64GB</storage>
+            <battery>10Hrs</battery>
+        </features>
+    </product>
+    <product id="3">
+        <name>Samsung S6</name>
+        <category>phone</category>
+        <price>650</price>
+        <stock>12</stock>
+        <features>
+            <storage>16GB</storage>
+            <battery>10Hrs</battery>
+        </features>
+    </product>
+</products>
+```
+We will be using the XML SerDe to analyze this data. First of all, we need to start a Hive prompt and add the downloaded jar:
+```
+hive> ADD JAR hivexmlserde-1.0.5.3.jar;
+Added [hivexmlserde-1.0.5.3.jar] to class path
+Added resources: [hivexmlserde-1.0.5.3.jar]
+```
+Next, we'll write create a table statement, as shown here:
+```
+CREATE TABLE product_xml(
+id STRING, 
+name STRING, 
+category STRING,
+price DOUBLE,
+stock BIGINT,
+features map<string,string>)
+ROW FORMAT SERDE 'com.ibm.spss.hive.serde2.xml.XmlSerDe'
+WITH SERDEPROPERTIES (
+"column.xpath.id"="/product/@id",
+"column.xpath.name"="/product/name/text()",
+"column.xpath.category"="/product/category/text()",
+"column.xpath.price"="/product/price/text()",
+"column.xpath.stock"="/product/stock/text()",
+"column.xpath.features"="/product/features/*"
+)
+STORED AS
+INPUTFORMAT 'com.ibm.spss.hive.serde2.xml.XmlInputFormat'
+OUTPUTFORMAT 'org.apache.hadoop.hive.ql.io.IgnoreKeyTextOutputFormat'
+TBLPROPERTIES (
+"xmlinput.start"="<product id",
+"xmlinput.end"="</product>"
+);
+```
+Now that the table is created, we can load the data into this table and execute the select query to check whether the data is loaded properly:
+```
+LOAD DATA LOCAL INPATH 'products.xml' INTO TABLE product_xml;
+hive> select * from product_xml;
+OK
+1	iPhone 6	phone	600.0	14	{"battery":"20Hrs","storage":"64GB"}
+2	iPhone 6 Plus	phone	800.0	15	{"battery":"10Hrs","storage":"64GB"}
+3	Samsung S6	phone	650.0	12 {"battery":"10Hrs","storage":"16GB"}
+Time taken: 0.071 seconds, Fetched: 3 row(s)
+```
+We can execute various queries, such as other Hive queries, and the XML SerDe will automatically take care of serialization and deserialization:
+```
+hive> select * from product_xml
+>where price > 620;
+OK
+2	iPhone 6 Plus	phone	800.0	15	{"battery":"10Hrs","storage":"64GB"}
+3	Samsung S6	phone	650.0	12	{"battery":"10Hrs","storage":"16GB"}
+Time taken: 0.123 seconds, Fetched: 2 row(s)
+```
 ### Json
 
 ### Avro
