@@ -76,7 +76,7 @@ In short, InputFormat reads files and identifies individual records, while DeSer
 https://joshuafennessy.com/2015/07/09/introduction-to-hive-complex-data-types-part-1-array/
 https://www.cloudera.com/documentation/enterprise/5-5-x/topics/impala_struct.html#struct
 
-CREATE TABLE user (
+`CREATE TABLE user (
      name      STRING,
      id        BIGINT,
      isFTE     BOOLEAN,
@@ -94,7 +94,7 @@ ROW FORMAT DELIMITED
     MAP KEYS TERMINATED BY '\003'
     LINES TERMINATED BY '\n';
 
-
+`
 ### XML
 
 ### Json
