@@ -377,4 +377,6 @@ https://www.slideshare.net/billkarwin/models-for-hierarchical-data
 https://www.slideshare.net/quipo/trees-in-the-database-advanced-data-structures/
 # Mutable data handling(CDC)
 # OLAP	
+## Aggregation in SQL
+https://www.safaribooksonline.com/library/view/joe-celkos-sql/9780128007617/B9780128007617000255.xhtml
 # Facts/Dimensional Modelling
