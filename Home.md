@@ -379,4 +379,5 @@ https://www.slideshare.net/quipo/trees-in-the-database-advanced-data-structures/
 # OLAP	
 ## Aggregation in SQL
 https://www.safaribooksonline.com/library/view/joe-celkos-sql/9780128007617/B9780128007617000255.xhtml
+https://www.safaribooksonline.com/library/view/joe-celkos-sql/9780128007617/B9780128007617000310.xhtml
 # Facts/Dimensional Modelling
