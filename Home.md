@@ -380,4 +380,8 @@ https://www.slideshare.net/quipo/trees-in-the-database-advanced-data-structures/
 ## Aggregation in SQL
 https://www.safaribooksonline.com/library/view/joe-celkos-sql/9780128007617/B9780128007617000255.xhtml
 https://www.safaribooksonline.com/library/view/joe-celkos-sql/9780128007617/B9780128007617000310.xhtml
+## Sql Window Functions
+https://community.modeanalytics.com/sql/tutorial/sql-window-functions/
+## Pivoting in SQL
+https://community.modeanalytics.com/sql/tutorial/sql-pivot-table/
 # Facts/Dimensional Modelling
