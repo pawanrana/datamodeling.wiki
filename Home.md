@@ -384,4 +384,6 @@ https://www.safaribooksonline.com/library/view/joe-celkos-sql/9780128007617/B978
 https://community.modeanalytics.com/sql/tutorial/sql-window-functions/
 ## Pivoting in SQL
 https://community.modeanalytics.com/sql/tutorial/sql-pivot-table/
+## SubQueries in SQL
+https://community.modeanalytics.com/sql/tutorial/sql-pivot-table/
 # Facts/Dimensional Modelling
