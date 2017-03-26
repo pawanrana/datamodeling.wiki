@@ -1,15 +1,3 @@
-## Model Data in Redis/DynamoDb (In-Memory, Key-value/Tuple Store)	
+This project intends to list and document all possible data modelling techniques in all popular kind of data store mechanism whether its traditional RDBMS or the recent popular NO Sql Stores or the Big Data Landscape(Hadoop). 
 
-	- Plain-Text (CSV, TSV, Fixed-Width)
-
-	- Complex Text (complex text structures, array, map, struct)  like Log files, time-series data
-
-	- XML
-
-	- Json
-
-	- Avro
-
-	- Parquet
-
-	- Custom
+We hope to cover commonly used Text data formats like, Delimited Files, XML, JSON as well as the most popular Binary File formats like Avro, Parquet, ORC and Sequence Files as the data storage formats to store data for the data modelling scenarios.
