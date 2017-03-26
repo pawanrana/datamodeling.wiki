@@ -386,4 +386,6 @@ https://community.modeanalytics.com/sql/tutorial/sql-window-functions/
 https://community.modeanalytics.com/sql/tutorial/sql-pivot-table/
 ## SubQueries in SQL
 https://community.modeanalytics.com/sql/tutorial/sql-pivot-table/
+## Data Cleansing in SQL
+https://community.modeanalytics.com/sql/tutorial/sql-string-functions-for-cleaning/
 # Facts/Dimensional Modelling
