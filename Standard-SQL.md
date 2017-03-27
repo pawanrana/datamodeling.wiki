@@ -11,6 +11,10 @@ https://community.modeanalytics.com/sql/tutorial/sql-pivot-table/
 https://community.modeanalytics.com/sql/tutorial/sql-string-functions-for-cleaning/
 # Temporal Data Modeling
 # Hierarchical Data Modelling
+## Adjacency List
+## Path Enumeration
+## Nested Sets
+## Closure Table
 https://www.slideshare.net/billkarwin/models-for-hierarchical-data
 https://www.slideshare.net/quipo/trees-in-the-database-advanced-data-structures/
 # Mutable data handling(CDC)
