@@ -1,4 +1,6 @@
 
+
+
 ## Model Data in Hbase/Cassandra	(Wide-Column Store/Column Family)
 
 	- Plain-Text (CSV, TSV, Fixed-Width)
