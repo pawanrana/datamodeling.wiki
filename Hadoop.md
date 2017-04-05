@@ -48,6 +48,16 @@ In short, InputFormat reads files and identifies individual records, while DeSer
 
 #Using SerDe in Hive
 [http://blog.cloudera.com/blog/2012/12/how-to-use-a-serde-in-apache-hive/](http://blog.cloudera.com/blog/2012/12/how-to-use-a-serde-in-apache-hive/)
+
+# Map/Reduce Optimizations
+Map function takes single aggregate and outputs bunch of key-value pairs. There is no data movement in Map phase as each Map function works on the data stored on that same node.
+Reduce function takes multiple map outputs for the same key and combines their values. Shuffling happens in Reduce phase as the map output data for the same key is sent to one node for Reduction.
+## Partitioner
+Partitioner does the Reduce side optimizations by enforcing parallelism in Reducer based on Partitions instead of Keys. Partition in this case is nothing but a group of keys that groups the data of multiple keys into one group. Now Each partition is sent to the Reducer where Reducer now reduces data using Parallel reduce functions, one function each for each key. This way we limit the Reducer invocation count in Map/Reduce.
+
+## Combiner
+Combiner is a Map side reduce function where data for same key is reduced on each Map node before it is send to Reduce phase to reduce the data further from various map nodes outputs. This results in shuffling less amount of data to the Reducers.
+
 # WIP
 ## Hadoop File Formats
 
