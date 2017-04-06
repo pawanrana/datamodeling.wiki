@@ -1,4 +1,5 @@
-
+## Relation database logical model
+![https://github.com/pawanrana/datamodeling/blob/master/Product-Logical-Model.jpg](https://github.com/pawanrana/datamodeling/blob/master/Product-Logical-Model.jpg)
 ## Model Data in CouchBase/MongoDb (Document-Store)	
 
 	- Plain-Text (CSV, TSV, Fixed-Width)
