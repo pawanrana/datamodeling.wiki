@@ -115,6 +115,32 @@ Working with the adjacency list model in pure SQL can be difficult at best. Befo
 
 ![https://github.com/pawanrana/datamodeling/blob/master/recursion-hierachies.jpg](https://github.com/pawanrana/datamodeling/blob/master/recursion-hierachies.jpg)
 ## Path Enumeration
+
+Store chain of ancestors in each node
+
+![https://github.com/pawanrana/datamodeling/blob/master/path-enumeration.jpg](https://github.com/pawanrana/datamodeling/blob/master/path-enumeration.jpg)
+
+### Query Ancestors
+
+```
+SELECT * from comments
+WHERE '1/4/6/7/' LIKE path || '%'
+```
+### Query Descendants
+
+```
+SELECT * from comments
+WHERE path LIKE '1/4/%'
+```
+
+### Add a new child
+
+```
+INSERT INTO comments (author, comment) VALUES ('Pawan','Nice!')
+SELECT path from comments WHERE comment_id=7
+UPDATE comments SET path=$parent_path||LAST_INSERT_ID()||'/' WHERE comment_id=LAST_INSERT_ID()
+```
+
 ## Nested Sets
 
 ![https://github.com/pawanrana/datamodeling/blob/master/nested_categories_1.png](https://github.com/pawanrana/datamodeling/blob/master/nested_categories_1.png)
