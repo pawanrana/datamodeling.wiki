@@ -15,6 +15,9 @@ https://community.modeanalytics.com/sql/tutorial/sql-string-functions-for-cleani
 https://www.safaribooksonline.com/library/view/joe-celkos-sql/9780128007617/B9780128007617000280.xhtml
 
 ## Adjacency List
+Store Parent Id adjacent to the record Id i.e. Each record knows about it's immediate parent only.
+|Record Id | Parent Id |
+|:         |:          |
 ## Path Enumeration
 ## Nested Sets
 ## Closure Table
