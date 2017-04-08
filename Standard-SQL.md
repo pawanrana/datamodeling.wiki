@@ -11,6 +11,9 @@ https://community.modeanalytics.com/sql/tutorial/sql-pivot-table/
 https://community.modeanalytics.com/sql/tutorial/sql-string-functions-for-cleaning/
 # Temporal Data Modeling
 # Hierarchical Data Modelling
+
+https://www.safaribooksonline.com/library/view/joe-celkos-sql/9780128007617/B9780128007617000280.xhtml
+
 ## Adjacency List
 ## Path Enumeration
 ## Nested Sets
