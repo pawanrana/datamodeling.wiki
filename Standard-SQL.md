@@ -29,15 +29,10 @@ Store Parent Id adjacent to the record Id i.e. Each record knows about it's imme
 left join
 adjacencylist child
 on (child.`Parent Id` = parent.`Record Id`) 
->
-`select * from adjacencylist parent
-left join
-adjacencylist child
-on (child.`Parent Id` = parent.`Record Id`)`
 
 ### Query Immediate Parent
 
-select * from adjacencylist child
+> select * from adjacencylist child
 join
 adjacencylist parent
 on (child.`Parent Id` = parent.`Record Id`)
