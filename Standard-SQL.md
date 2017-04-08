@@ -16,8 +16,8 @@ https://www.safaribooksonline.com/library/view/joe-celkos-sql/9780128007617/B978
 
 ## Adjacency List
 Store Parent Id adjacent to the record Id i.e. Each record knows about it's immediate parent only.
-|Record Id | Parent Id |
-|:         |:          |
+|Record Id | Parent Id | Other Column
+| ------------- |:-------------:| -----:|
 ## Path Enumeration
 ## Nested Sets
 ## Closure Table
