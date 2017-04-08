@@ -116,6 +116,12 @@ Working with the adjacency list model in pure SQL can be difficult at best. Befo
 ![https://github.com/pawanrana/datamodeling/blob/master/recursion-hierachies.jpg](https://github.com/pawanrana/datamodeling/blob/master/recursion-hierachies.jpg)
 ## Path Enumeration
 ## Nested Sets
+
+![https://github.com/pawanrana/datamodeling/blob/master/nested_categories_1.png](https://github.com/pawanrana/datamodeling/blob/master/nested_categories_1.png)
+
+![https://github.com/pawanrana/datamodeling/blob/master/nested_numbered.png](https://github.com/pawanrana/datamodeling/blob/master/nested_numbered.png)
+
+![https://github.com/pawanrana/datamodeling/blob/master/nested_numbered_tree.png](https://github.com/pawanrana/datamodeling/blob/master/nested_numbered_tree.png)
 ## Closure Table
 https://www.slideshare.net/billkarwin/models-for-hierarchical-data
 https://www.slideshare.net/quipo/trees-in-the-database-advanced-data-structures/
