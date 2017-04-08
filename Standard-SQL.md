@@ -111,6 +111,9 @@ WHERE t1.name = 'ELECTRONICS' AND t4.name = 'FLASH';
 
 Working with the adjacency list model in pure SQL can be difficult at best. Before being able to see the full path of a category we have to know the level at which it resides. In addition, special care must be taken when deleting nodes because of the potential for orphaning an entire sub-tree in the process (delete the portable electronics category and all of its children are orphaned). Some of these limitations can be addressed through the use of client-side code or stored procedures. With a procedural language we can start at the bottom of the tree and iterate upwards to return the full tree or a single path. We can also use procedural programming to delete nodes without orphaning entire sub-trees by promoting one child element and re-ordering the remaining children to point to the new parent.
 
+### Recursion in SQL
+
+![https://github.com/pawanrana/datamodeling/blob/master/recursion-hierachies.jpg](https://github.com/pawanrana/datamodeling/blob/master/recursion-hierachies.jpg)
 ## Path Enumeration
 ## Nested Sets
 ## Closure Table
