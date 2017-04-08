@@ -24,6 +24,12 @@ Store Parent Id adjacent to the record Id i.e. Each record knows about it's imme
 |	3	|	1	|	Record3	|
 
 ### Query Immediate Child
+
+> select * from adjacencylist parent
+left join
+adjacencylist child
+on (child.`Parent Id` = parent.`Record Id`)> 
+
 `select * from adjacencylist parent
 left join
 adjacencylist child
